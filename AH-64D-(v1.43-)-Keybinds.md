@@ -1,0 +1,22 @@
+- Cycle Right MPD Page - Custom User 1
+- Cycle Left MPD Page - Custom User 2
+- Gun Tracking - Custom User 3
+- WAS/Weapon Action Switch - Custom User 4
+- TSD/FCR Targets Filtering - Custom User 6
+- TSD Range Setting - Custom User 7
+- TSD Mode - Custom User 8
+- PFZ Selection - Custom User 9
+- IR Jammer Toggle - Custom User 11
+- RF Jammer Toggle- Custom User 12
+- Manual/Automatic Jammers Toggle - Custom User 13
+- ASE Autopage Settings - Custom User 14
+- IHADSS Mode - Custom User 15
+- Cycle Waypoint Backward - Custom User 17
+- Cycle Waypoint Forward - Custom User 18
+- Toggle Head Tracking - Custom User 19
+- Crosshair Action - Custom User 20
+
+- Toggle FCR On/Off - Salute
+- Sensors Selection - OpticsMode
+- Gun Burst, Rocket Salvo, Hellfire Trajectory - Binocular
+- PNVS Control - Analog Look
