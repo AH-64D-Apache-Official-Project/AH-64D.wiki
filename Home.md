@@ -1,1 +1,1 @@
-Welcome to the AH64D-v1.43- wiki!
+Welcome to the AH-64D (v1.43+) Wiki!
