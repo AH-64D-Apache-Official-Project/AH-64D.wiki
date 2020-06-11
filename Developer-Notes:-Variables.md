@@ -7,4 +7,4 @@ Specifies how the gun shall be controlled. One of the following modes:
 * 0 - FCR
 * 1 - HMD
 * 2 - AUTO
-* 4 - FXD
+* 3 - FXD
