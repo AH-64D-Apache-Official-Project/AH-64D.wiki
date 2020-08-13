@@ -1,4 +1,4 @@
-Since the Apache mod aims for realism in as many places as possible, we use a lot of terms and acronyms for their specificity and shortness but these can seem obscure from outside. Here is a list of such terms and what they mean.
+Since the Apache mod aims for realism in as many places as possible, so like in the real aircraft we use a lot of terms and acronyms for their specificity and shortness but some of these can seem obscure without knowing what they mean. Here is a list of such terms and what they mean.
 
 | Term | Definition |
 | :-- | :-- |
