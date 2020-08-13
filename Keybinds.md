@@ -30,4 +30,4 @@ To see how to map controls, see our page on [Setting up](https://github.com/Sach
 | Salute | Toggle FCR On/Off | :x:
 | OpticsMode | Sensors Selection | :x:
 | Binocular | Gun Burst, Rocket Salvo, Hellfire Trajectory | :x: 
-- PNVS Control - Analog Look
+| Analog look |PNVS Control | n/a |
