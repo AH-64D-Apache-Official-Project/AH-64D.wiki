@@ -10,7 +10,7 @@ Welcome to the AH-64D (v1.43+) Wiki !
 
 ### Other resources
 
-* [Checklist](pdf/AH64D-CHECKLIST.pdf)
+* [Checklist](pdf/AH-64D-CHECKLIST.pdf)
 
 ### Advanced topics
 * [Head tracking mode](Head-Tracking)
