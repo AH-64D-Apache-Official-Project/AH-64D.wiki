@@ -7,6 +7,7 @@ Since the Apache mod aims for realism in as many places as possible, so like in 
 | EUFD / UFD | Enhanced up front display / up front display - the small display above the right-hand MPD. It statically displays important data like WCAs / radio channels / time / fuel etc.
 | IHADSS | Integrated Helmet and Display Sight System - the helmet mounted display that the Apache uses. |
 | KU | Keyboard unit. The small keyboard on the left hand side of the cockpit. (:construction: not currently implemented) |
+| HDU | Helmet Display Unit |
 | HMD | Head mounted display - the monocle display attached to the cockpit that displays the IHADSS' interface |
 | MPD | Multi-purpose display. The two displays that are visible in both the PLT and CPG seat. These are the operator's primary method of accessing avionics and targeting information |
 | PFZ | Priority fire zone - a zone that can be designated on the TSD as an area of interest. It can be then used to filter the display by area, or you can transmit targets in the area to another Apache. |
