@@ -4,6 +4,7 @@ Since the Apache mod aims for realism in as many places as possible, so like in 
 | :-- | :-- |
 | APU | Auxiliary Power unit - a small gas turbine engine that doesn't provide propulsion, and is only used to provide the power and pressure necessary to start up the Apache. It is turned off during flight |
 | CPG | Copilot gunner - the front seater |
+| DP | Display processor |
 | EUFD / UFD | Enhanced up front display / up front display - the small display above the right-hand MPD. It statically displays important data like WCAs / radio channels / time / fuel etc.
 | IHADSS | Integrated Helmet and Display Sight System - the helmet mounted display that the Apache uses. |
 | KU | Keyboard unit. The small keyboard on the left hand side of the cockpit. (:construction: not currently implemented) |
