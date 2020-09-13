@@ -4,7 +4,7 @@
 4. Left & Right Engine Switches
 5. NV Mode
 6. Anti-Collision Lights
-7. Flood (Cockpit Lights) Lights. 
+7. Flood (Cockpit Lights) Lights
 8. Power Levers Off
 9. Power Levers Idle Mode
 10. Power Levers Fly Mode
