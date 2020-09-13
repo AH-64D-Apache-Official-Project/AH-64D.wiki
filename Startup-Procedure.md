@@ -7,4 +7,4 @@
 7. Right Engine Idle
 8. Engine Set To Fly (Full Power)
 
-![](https://imgur.com/pzDUGZC)
+![]([img]https://i.imgur.com/pzDUGZC.png[/img])
