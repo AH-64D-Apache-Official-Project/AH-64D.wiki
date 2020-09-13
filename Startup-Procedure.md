@@ -1,10 +1,12 @@
 1. Battery
 2. APU
 3. Rotor Brake Switch
-4. Left Engine Switch
-5. Right Engine Switch
-6. Left Engine Idle
-7. Right Engine Idle
-8. Engine Set To Fly (Full Power)
+4. Left & Right Engine Switches
+5. NV Mode
+6. Anti-Collision Lights
+7. Flood (Cockpit Lights) Lights. 
+8. Power Levers Off
+9. Power Levers Idle Mode
+10. Power Levers Fly Mode
 
-![]([img]https://i.imgur.com/pzDUGZC.png[/img])
+![]([img]https://i.imgur.com/LRzAM2e.png[/img])
