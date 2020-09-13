@@ -9,4 +9,4 @@
 9. Power Levers Idle Mode
 10. Power Levers Fly Mode
 
-![]([img]https://i.imgur.com/LRzAM2e.png[/img])
+![](https://i.imgur.com/LRzAM2e.png)
