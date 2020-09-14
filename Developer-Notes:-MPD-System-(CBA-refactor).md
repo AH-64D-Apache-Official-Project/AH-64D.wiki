@@ -52,3 +52,22 @@ To handle controls, there is code in `fza_fnc_mpdHandleControl` that checks what
 You need to modify code in the two following areas:
 * Add your MPD's Init, Destruct and Draw to `fza_fnc_mpdUpdateDisplays`.
 * Add your MPD's HandleControl to `fza_fnc_mpdHandleControl`
+
+## API
+
+To learn information about the MPDs, the following interfaces are available:
+
+| Function | Description |
+| :-- | :-- |
+| `fza_fnc_mpdGetCurrentDisplay` | Gets which display is currently open. |
+| `fza_fnc_mpdSetDisplay` | Changes the MPD on a given interface. |
+
+There are also some helper functions that are available to simplify the code in your MPD Page's functions:
+
+| Function | Description |
+| :-- | :-- |
+| `fza_fnc_mpdUpdateMap` | Does the necessary maths and animation to line up the moving map on the TSD. |
+| `fza_fnc_updatePoints` | Does the necessary maths and animation to display a point on the TSD map. |
+| `fza_fnc_drawNumberSelections` | Does the necessary maths and texturing to display a number on a series of TSDs. |
+
+> :information_source: Each of these have documentation in the comment in their file, check there to learn how to use them.
