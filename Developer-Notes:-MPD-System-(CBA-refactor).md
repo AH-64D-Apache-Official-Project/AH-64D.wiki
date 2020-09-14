@@ -68,6 +68,6 @@ There are also some helper functions that are available to simplify the code in 
 | :-- | :-- |
 | `fza_fnc_mpdUpdateMap` | Does the necessary maths and animation to line up the moving map on the TSD. |
 | `fza_fnc_updatePoints` | Does the necessary maths and animation to display a point on the TSD map. |
-| `fza_fnc_drawNumberSelections` | Does the necessary maths and texturing to display a number on a series of TSDs. |
+| `fza_fnc_drawNumberSelections` | Does the necessary maths and texturing to display a number on a series of named selections. |
 
 > :information_source: Each of these have documentation in the comment in their file, check there to learn how to use them.
