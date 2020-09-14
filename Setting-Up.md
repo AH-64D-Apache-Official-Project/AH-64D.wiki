@@ -6,9 +6,12 @@ This is a tutorial on how to set up the AH64D Apache mod. This is short, but ess
 
 Due to how many features this custom aircraft has, we have multiple additional keybinds that you can map. There is no default, so you will have to do this. Here is the [[full list|Keybinds]] of keybinds.
 
+
 At a bare minimum, you must map "Custom User 20" - which is used to click on buttons in the cockpit. You can not fly the aircraft without it.
 
 To do this, complete the following steps:
+
+> :information_source: These steps can also be done from the in-game menu accessed by pressing the `Esc` key. You should not have to restart your game afterwards.
 
 1. From the main menu go to *Options -> Controls*
 2. In Controls, look at the *Custom controls* tab
