@@ -27,3 +27,5 @@
 ## Right Panel
 1. Click To Bring Up Monocle
 ![](https://i.imgur.com/Qu8Yb5D.png)
+
+## Startup Porcedure
