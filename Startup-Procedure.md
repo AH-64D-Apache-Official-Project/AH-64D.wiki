@@ -38,8 +38,8 @@
 
 6. Once NG% Is At 23%, Move Left Engine Power Lever To Idle (left panel)
 7. Repeat Step 5 & 6 For The Right Engine.
-8. Wait Until NR% Is Stable On 71% As Shown On Image
+8. Wait Until Np & Nr Are Stable On 71% As Shown On Image
 ![](https://i.imgur.com/AVQ67vk.png)
 
-9. Move Power Levers To Fly Mode (left panel). Wait Until NR% Reaches 101%. 
+9. Move Power Levers To Fly Mode (left panel). Np & Nr – VERIFY 101% (engine page on MPD).
 10. Turn APU Off (left panel)
