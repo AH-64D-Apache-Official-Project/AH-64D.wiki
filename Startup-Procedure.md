@@ -42,4 +42,6 @@
 ![](https://i.imgur.com/AVQ67vk.png)
 
 9. Move Power Levers To Fly Mode (left panel). Np & Nr – VERIFY 101% (engine page on MPD).
+![](https://i.imgur.com/IMiYpBy.png)
+
 10. Turn APU Off (left panel)
