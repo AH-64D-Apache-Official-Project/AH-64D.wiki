@@ -13,3 +13,5 @@
 ![](https://i.imgur.com/LRzAM2e.png)
 
 
+## Front Panel
+![](https://i.imgur.com/pezrnf9.png)
