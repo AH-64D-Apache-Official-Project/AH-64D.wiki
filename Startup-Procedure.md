@@ -23,3 +23,7 @@
 7. Altitude Altimeter + Air Speed Altimeter
 
 ![](https://i.imgur.com/pezrnf9.png)
+
+## Right Panel
+1. Click To Bring Up Monocle
+![](https://i.imgur.com/Qu8Yb5D.png)
