@@ -14,4 +14,12 @@
 
 
 ## Front Panel
+1. FIRE DET/EXTG (Warning test)
+2. UFD – Monitor
+3. Left MPD
+4. Right MPD
+5. IHADSS Toggle Switch
+6. Compass
+7. Altitude Altimeter + Air Speed Altimeter
+
 ![](https://i.imgur.com/pezrnf9.png)
