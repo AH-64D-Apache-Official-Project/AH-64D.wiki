@@ -1,3 +1,4 @@
+## Left Panel
 1. Battery
 2. APU
 3. Rotor Brake Switch
@@ -10,3 +11,5 @@
 10. Power Levers Fly Mode
 
 ![](https://i.imgur.com/LRzAM2e.png)
+
+
