@@ -29,3 +29,9 @@
 ![](https://i.imgur.com/Qu8Yb5D.png)
 
 ## Startup Porcedure
+1. Turn On Battery (left panel)
+2. Perform Full Fire Check (front panel)
+3. Click on the APU (left panel) - Check UFD For Messages (front Panel)
+4. Switch Rotor Break To Off (left panel)
+5. Turn On Left Engine And Check NG% At The Right MPD (engine page). It Should Reach 23%
+![](https://i.imgur.com/C6JnC7L.png)
