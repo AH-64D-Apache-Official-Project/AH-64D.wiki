@@ -41,5 +41,5 @@
 8. Wait Until NR% Is Stable On 71% As Shown On Image
 ![](https://i.imgur.com/AVQ67vk.png)
 
-9. Move Power Levers To Fly Mode (left panel)
+9. Move Power Levers To Fly Mode (left panel). Wait Until NR% Reaches 101%. 
 10. Turn APU Off (left panel)
