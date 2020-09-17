@@ -13,7 +13,7 @@ FCR scans up to 8km.
 ![](https://i.imgur.com/fWSOHiy.png)
 
 ## Step 3 - Activate your Radar
-Press ""\"" in order to activate your radar.
+Press **/** on your keyboard in order to activate your radar.
 
 **The FCR has two situations - Ground and Air. To switch between them, click right mouse button + left ctrl**.
 
