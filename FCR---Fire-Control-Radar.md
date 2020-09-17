@@ -1,5 +1,5 @@
 **The Longbow FCR version enables automatic Target detection, Location, Classification and Prioritization.**
-
+FCR scans up to 8km.
 
 ## Step 1 - Choose the Longbow FCR version from the editor. 
 
@@ -8,6 +8,8 @@
 ## Step 2 - Open your FCR page 
 1. Radar Guided Missile - Marked with R (Radar). The L are Laser Guided Missiles.
 2. Press to go to FCR page 
+3. Remember - FCR scans up to 8km away.
+
 ![](https://i.imgur.com/fWSOHiy.png)
 
 ## Step 3 - Activate your Radar
