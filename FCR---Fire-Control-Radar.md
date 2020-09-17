@@ -24,3 +24,7 @@ Air radar scans 360 degrees while Ground radar scans less the 180 degrees (class
 ## Air Radar
 
 ![](https://i.imgur.com/Hp4yyiR.png)
+
+## Target Types
+
+![](https://i.imgur.com/Nx3tJgX.png)
