@@ -7,7 +7,7 @@ FCR scans up to 8km.
 
 ## Step 2 - Open your FCR page 
 1. Radar Guided Missile - Marked with R (Radar). The L are Laser Guided Missiles.
-2. Press to go to FCR page 
+2. Press button to go to FCR page 
 3. Remember - FCR scans up to 8km away.
 
 ![](https://i.imgur.com/fWSOHiy.png)
