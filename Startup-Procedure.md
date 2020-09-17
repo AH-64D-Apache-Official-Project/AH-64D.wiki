@@ -15,3 +15,4 @@
 ![](https://i.imgur.com/IMiYpBy.png)
 
 10. Turn APU Off (left panel)
+11. Fly
