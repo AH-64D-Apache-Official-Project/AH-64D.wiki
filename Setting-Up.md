@@ -1,6 +1,6 @@
 # Mod Setup
 
-This is a tutorial on how to set up the AH64D Apache mod. This is short, but essential to do if you want to fly this aircraft!
+This is a tutorial on how to set up the AH-64D Apache Project mod for ArmA 3. This is short, but essential to do if you want to fly this aircraft!
 
 ## Key bindings
 
