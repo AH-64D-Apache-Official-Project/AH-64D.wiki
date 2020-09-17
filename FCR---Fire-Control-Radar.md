@@ -9,3 +9,13 @@
 1. Radar Guided Missile - Marked with R (Radar). The L are Laser Guided Missiles.
 2. Press to go to FCR page 
 ![](https://i.imgur.com/Ry964F2.png)
+
+## Step 3 - Activate your Radar
+Press "\" in order to activate your radar.
+
+**The FCR has two situations - Ground and Air. To switch between them, click right mouse button + left ctrl**
+Air radar scans 360 degrees while Ground radar scans less the 180 degrees (classified).
+
+## Ground Radar
+
+![](https://i.imgur.com/m569qfj.png)
