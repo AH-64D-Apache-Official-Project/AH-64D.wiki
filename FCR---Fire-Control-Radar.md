@@ -33,5 +33,7 @@ Air radar scans 360 degrees while Ground radar scans less the 180 degrees (class
 ![](https://i.imgur.com/UGsi2At.png)
 
 ## How to cycle between targets?
+
 Bind this key to cycle between targets
+
 ![](https://i.imgur.com/gtUBumt.png)
