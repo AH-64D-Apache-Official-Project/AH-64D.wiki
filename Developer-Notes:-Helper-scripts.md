@@ -43,6 +43,35 @@ _heli addAction ["<t color='#ffff00'>Export data</t>", {
 }, nil, 1.5, true, false];
 ```
 
+# Variable logging
+
+Copies all variables with the prefix `fza_ah64` to the clipboard
+
+```sqf
+private _arr = ["GLOBAL VARIABLES:"]; 
+{ 
+    private _split = _x splitString "_"; 
+    if (count _split >= 2) then { 
+        if (_split # 0 == "fza" && _split # 1 == "ah64") then { 
+            _arr pushBack (format ["%1 = %2", _x, currentNamespace getVariable _x]); 
+        }; 
+    }; 
+} 
+forEach (allVariables currentNamespace); 
+_arr pushBack "APACHE VARIABLES:"; 
+{ 
+    private _split = _x splitString "_"; 
+    if (count _split >= 2) then { 
+        if (_split # 0 == "fza" && _split # 1 == "ah64") then { 
+            _arr pushBack (format ["%1 = %2", _x, vehicle player getVariable _x]); 
+        }; 
+    }; 
+} 
+forEach (allVariables vehicle player); 
+ 
+copyToClipboard (_arr joinString toString [13, 10])
+```
+
 # Auto engine startup
 
 Turn on your battery, your APU then run this script.
