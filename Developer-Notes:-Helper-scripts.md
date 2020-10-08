@@ -1,4 +1,4 @@
-These are scripts that are meant for developers and testers to use to debug this mod. These are **NOT** supported for general use and are only for debugging use. Your mileage may vary.
+> :heavy_exclamation_mark: These are scripts that are meant for developers and testers to use to debug this mod. These are **NOT** supported for general use and are only for debugging use. It could even crash your game! 
 
 # Engine datalogger
 
