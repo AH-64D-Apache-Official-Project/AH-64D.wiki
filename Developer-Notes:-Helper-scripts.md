@@ -4,6 +4,7 @@ These are scripts that are meant for developers and testers to use to debug this
 
 Adds 3 options to your action menu to record the engine RPMs and torques. This can then be exported into CSV format, in the schema
 | No. | Description | Units |
+| --: | :-- | :-- |
 | 1 | Game time since mission start | Seconds |
 | 2 | Engine 1 RPM | RPM |
 | 3 | Engine 2 RPM | RPM |
