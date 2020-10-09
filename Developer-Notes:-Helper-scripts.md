@@ -80,6 +80,6 @@ This is really not recommended, it jumps between engine states in a not supporte
 
 ```sqf
 vehicle player setVariable ["fza_ah64_enginestates", [["FLY", time], ["FLY", time]]];
-_heli animate["plt_eng1_throttle", 1];
-_heli animate["plt_eng2_throttle", 1];
+vehicle player animate["plt_eng1_throttle", 1];
+vehicle player animate["plt_eng2_throttle", 1];
 ```
