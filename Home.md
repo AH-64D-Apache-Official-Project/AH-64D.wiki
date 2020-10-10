@@ -1,16 +1,26 @@
-Welcome to the AH-64D (v1.43+) Wiki !
+Welcome to the AH-64D (v1.43+) Wiki!
+
+This documentation is a work in progress, but contains a lot of the information that you need to know for this mod! If would like to contribute some of your time to help us with this work then please contact mattysmith22 on our discord channel!
+
+[![Discord icon](images/discord-logo.png)Join our discord here!](https://discord.gg/rB6yDDy)
 
 ## Tutorials:
 
 ### Essentials
 
 * [Setting Up](Setting-Up)
-* [MPDs](MPDs)
+* [Keybinds](Keybinds)
 * [Glossary of terms](Glossary-of-terms)
+* [Startup procedure](Startup-Procedure)
+
+### Avionics
+* [MPDs](MPDs)
+* [Cockpit Controls](Cockpit-controls)
+* [Fire Control Radar](Fire-Control-Radar)
+
+### User interface
+* [Head tracking mode](Head-Tracking)
 
 ### Other resources
-
 * [Checklist](pdf/AH-64D-CHECKLIST.pdf)
-
-### Advanced topics
-* [Head tracking mode](Head-Tracking)
+* [Legacy training manual](http://mechmodels.com/mas/downloads/ah64v2/manual/ah64dv2_manual.html)
