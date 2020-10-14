@@ -1,7 +1,7 @@
 # Introduction
 
 The WPN or Weapon page is one of the most important pages for the Co-Pilot Gunner (CPG). It is used to interact with the weapons and sensors present on the Apache.
-The weapon page will give you different options and information depending on the weapon you have selected. It will also show you the quantity of missiles, rockets and 30mm you have onboard. This page has multiple configurations depending on the currently selected weapons syst
+The weapon page will give you different options and information depending on the weapon you have selected. It will also show you the quantity of missiles, rockets and 30mm you have onboard. This page has multiple configurations depending on the currently selected weapons systems
 
 ## Safe
 
