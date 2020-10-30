@@ -1,4 +1,4 @@
-Welcome to the AH-64D (v1.43+) Wiki!
+Welcome to the AH-64D Official Project Wiki!
 
 This documentation is a work in progress, but contains a lot of the information that you need to know for this mod! If would like to contribute some of your time to help us with this work then please contact mattysmith22 on our discord channel!
 
