@@ -4,7 +4,7 @@ List of changes from the steam version to the dev version
 1st - rewrote the mod to add CBA compat rewriting so much stuff that the specifics can't be written up in a changelog & it mostly rewrites the backend (Mattysmith22)
 (basics outcome of this change is major mod optimization using CBA functions and error fixes)
 
-##Ongoing Changelog
+## Ongoing Changelog
  - CBA compat change has brought control options so you can bing keys to functions (Mattysmith22)
  - New AFM flight profile (BradMick)
  - missile tracking lag reduction on servers
@@ -32,14 +32,14 @@ List of changes from the steam version to the dev version
  - Fixed turning off the engine when a player gets in cargo
  - Adjusted landing light strength and direction
 
-##Stuff that has changed but might be mute after future updates
+## Stuff that has changed but might be mute after future updates
  - Rearming time changeable as server config ( will disappear with vanilla pylon update)
  - M230 & Laser are unstable & jittery (Known unintentional bug from CBA update)
  - Rearming locality issues when rearming with two people present on airframe (will be fixed with vanilla pylon update)
 
-##Upcoming updates
+## Upcoming updates
  - Vanilla pylon system (requires ace to configure pylon mid mission)
  - Target point tracking (LCTRL + T)
 
-##Currently broken items
+## Currently broken items
  - Cscope still flickers when presented with more than 16 targets
