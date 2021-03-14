@@ -24,4 +24,4 @@ This documentation is a work in progress, but contains a lot of the information 
 ### Other resources
 * [Checklist](pdf/AH-64D-CHECKLIST.pdf)
 * [Legacy training manual](http://mechmodels.com/mas/downloads/ah64v2/manual/ah64dv2_manual.html)
-* [Official Apache changelog Ongoing](Official-Apache-changelog--Ongoing)
+* [Apache changelog Ongoing](Apache-changelog--Ongoing)
