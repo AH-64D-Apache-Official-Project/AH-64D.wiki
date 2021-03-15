@@ -4,7 +4,7 @@ This mod adds a lot of custom controls that you can bind. What you may find thou
 
 It is recommended at first to not set up these these controls, and instead gain practice with the mod first and as you start to want quicker access to more controls, add them then.
 
-To see how to map controls, see our page on [Setting up](https://github.com/SachaOropeza/AH64D-Project/wiki/Setting-Up#Key-bindings)
+To see how to map controls, see our page on [Setting Up](Setting-Up)
 
 | Control | Action | Can be done without binding control |
 | :-- | :-- | :-- |
