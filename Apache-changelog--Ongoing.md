@@ -1,4 +1,4 @@
- - Custom mod system Official apache changlog For Post CBA Compat - Rosd6(ollieollieolllie)
+ - Custom mod system Official apache changelog For Post CBA Compat - Rosd6(ollieollieolllie)
 List of changes from the steam version to the dev version
 
 1st - rewrote the mod to add CBA compat rewriting so much stuff that the specifics can't be written up in a changelog & it mostly rewrites the backend (Mattysmith22)
@@ -31,14 +31,12 @@ List of changes from the steam version to the dev version
  - Changed default loadout for the FCR variant
  - Fixed turning off the engine when a player gets in cargo
  - Adjusted landing light strength and direction
+ - Vanilla pylon system update (requires ace to configure pylon mid-mission)
 
 ## Stuff that has changed but might be mute after future updates
- - Rearming time changeable as server config ( will disappear with vanilla pylon update)
  - M230 & Laser are unstable & jittery (Known unintentional bug from CBA update)
- - Rearming locality issues when rearming with two people present on airframe (will be fixed with vanilla pylon update)
 
 ## Upcoming updates
- - Vanilla pylon system (requires ace to configure pylon mid mission)
  - Target point tracking (LCTRL + T)
 
 ## Currently broken items
