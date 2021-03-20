@@ -37,7 +37,7 @@ _heliSpeed
 
 ## Functions
 
-1) All function shall be defined using [CfgFunctions](https://community.bistudio.com/wiki/Arma_3:_Functions_Library). Functions to be `execVM`ed will never be added to the mod, in fact old functions that work like this should be moved to the new method gradually.
+1) All functions shall be defined using [CfgFunctions](https://community.bistudio.com/wiki/Arma_3:_Functions_Library). Functions to be `execVM`ed will never be added to the mod, in fact old functions that work like this should be moved to the new method gradually.
 
 2) Functions will be organised into folders related to what they do, and named with a prefix that is the name of their folder. For example a function with in the `mpd` folder may be called `fza_fnc_mpd<name>`
 
