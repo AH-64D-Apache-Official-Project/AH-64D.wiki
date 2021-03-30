@@ -32,6 +32,10 @@ List of changes from the steam version to the dev version
  - Fixed turning off the engine when a player gets in cargo
  - Adjusted landing light strength and direction
  - Vanilla pylon system update (requires ace to configure pylon mid-mission)
+ - host of textures that have been submitted
+ - FPS improvements
+ - Vanilla texture system
+ - improved FCR scripts
 
 ## Stuff that has changed but might be mute after future updates
  - M230 & Laser are unstable & jittery (Known unintentional bug from CBA update)
