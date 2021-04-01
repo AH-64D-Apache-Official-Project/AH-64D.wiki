@@ -36,12 +36,13 @@ List of changes from the steam version to the dev version
  - FPS improvements
  - Vanilla texture system
  - improved FCR scripts
+ - Target point tracking (LCTRL + T)
 
 ## Stuff that has changed but might be mute after future updates
  - M230 & Laser are unstable & jittery (Known unintentional bug from CBA update)
 
 ## Upcoming updates
- - Target point tracking (LCTRL + T)
+ - TBD
 
 ## Currently broken items
  - Cscope still flickers when presented with more than 16 targets
