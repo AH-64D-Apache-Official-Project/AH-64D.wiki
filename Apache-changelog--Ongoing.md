@@ -36,6 +36,7 @@ List of changes from the steam version to the dev version
  - FPS improvements
  - Vanilla texture system
  - improved FCR scripts
+ - textures for the different Hellfire types now available
  - Target point tracking (LCTRL + T)
 
 ## Stuff that has changed but might be mute after future updates
