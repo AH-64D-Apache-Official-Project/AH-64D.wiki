@@ -9,7 +9,7 @@ The color indicates how severe the message is.
 * YELLOW = CAUTIONS = Damage that requires you to return to repair facilities ASAP.
 * GREEN = ADVISORIES = Letting you know that something needs your attention eventually.
 
-**Warnings:*** * 
+**Warnings:**
 * Engine 1 Fire
 * Engine 2 Fire
 * High Rotor RPM
