@@ -1,5 +1,7 @@
 # Warnings, Cautions, Advisories Page
 
+![Image of WCA MPD page](images/mpd/mpd_wca.jpg)
+
 ## Introduction
 
 * This page is available on both MPD screens. 
