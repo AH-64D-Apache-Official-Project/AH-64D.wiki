@@ -1,4 +1,6 @@
-Warnings, Cautions, Advisories Page
+# Warnings, Cautions, Advisories Page
+
+## Introduction
 
 * This page is available on both MPD screens. 
 * It can only be accessed by using the "Cycle MPD" function on either side. 
@@ -9,7 +11,7 @@ The color indicates how severe the message is.
 * YELLOW = CAUTIONS = Damage that requires you to return to repair facilities ASAP.
 * GREEN = ADVISORIES = Letting you know that something needs your attention eventually.
 
-**Warnings:**
+## Warnings:
 * Engine 1 Fire
 * Engine 2 Fire
 * High Rotor RPM
@@ -17,7 +19,7 @@ The color indicates how severe the message is.
 * Tail Rotor Hydraulics Failure
 * Main Transmission (XMSN) Failure 
 
-**Cautions:**
+## Cautions:
 * Tail Rotor Degraded
 * Main Transmission (XMSN) Degraded
 * Aft Fuel Low - (About 20 min of fuel)
@@ -29,7 +31,7 @@ The color indicates how severe the message is.
 * GUN Jam
 * FCR Fail
 
-**Advisories:**
+## Advisories:
 * APU ON 
 * Canopy Open 
 * Engine 1 Start (Start switch selected)
