@@ -1,7 +1,9 @@
 Warnings, Cautions, Advisories Page
 
-This page is available on both MPD screens. It can only be accessed by Using the "Cycle MPD" function on either side. 
-If there is anything wrong with the helicopter, a message will appear on this screen. The color indicates how severe the message is.
+This page is available on both MPD screens. 
+It can only be accessed by using the "Cycle MPD" function on either side. 
+If there is anything wrong with the helicopter, a message will appear on this screen. 
+The color indicates how severe the message is.
 RED = WARNINGS = Severe damage that will affect your ability to continue to fly, Conduct an emergency landing.
 YELLOW = CAUTIONS = Damage that requires you to return to repair facilities ASAP.
 GREEN = ADVISORIES = Letting you know that something needs your attention eventually.
