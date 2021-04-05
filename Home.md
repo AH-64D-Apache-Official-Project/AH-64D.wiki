@@ -6,7 +6,7 @@ This documentation is a work in progress, but contains a lot of the information 
 
 ## Tutorials:
 
-![E2Fire](images/tex/MPD/RFJAMOHEAT.paa)
+![E2Fire](images/tex/MPD/RFJAMOHEAT.png)
 
 ### Essentials
 
