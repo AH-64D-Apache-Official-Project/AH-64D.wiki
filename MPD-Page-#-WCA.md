@@ -1,6 +1,6 @@
 # Warnings, Cautions, Advisories Page
 
-![Image of ENG MPD page](images/mpd/page_wca.png)
+![Image of WCA MPD page](images/mpd/page_wca.jpg)
 
 ## Introduction
 
