@@ -4,9 +4,7 @@ This documentation is a work in progress, but contains a lot of the information 
 
 # [![Discord icon ](images/discord-logo.png)Join our discord here!](https://discord.gg/rB6yDDy)
 
-## Tutorials:
-
-### Essentials
+### Introduction
 
 * [Setting Up](Setting-Up)
 * [Keybinds](Keybinds)
@@ -16,6 +14,9 @@ This documentation is a work in progress, but contains a lot of the information 
 ### Avionics
 * [MPDs](MPDs)
 * [Cockpit Controls](Cockpit-controls)
+
+## Weapons & Targeting
+* [Weapon Sighting](Weapon-Sighting)
 * [Fire Control Radar](Fire-Control-Radar)
 
 ### User interface
