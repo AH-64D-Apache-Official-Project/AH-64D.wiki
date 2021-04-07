@@ -15,7 +15,7 @@ This documentation is a work in progress, but contains a lot of the information 
 * [MPDs](MPDs)
 * [Cockpit Controls](Cockpit-controls)
 
-## Weapons & Targeting
+### Weapons & Targeting
 * [Weapon Sighting](Weapon-Sighting)
 * [Fire Control Radar](Fire-Control-Radar)
 
