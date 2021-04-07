@@ -28,9 +28,9 @@ Here is a list of all the pages and where you can open them:
 
 | Page | Left? | Right? | Page | Left? | Right? |
 | :-- | :-: | :-: | :-- | :-: | :-: |
-| DMS | :heavy_check_mark: | :heavy_check_mark: |WCA | :heavy_check_mark: | :heavy_check_mark:
-| WPN | :heavy_check_mark: | :x: | [TSD](./MPD-Page:-TSD) | :x: | :heavy_check_mark: |
+| DMS | :heavy_check_mark: | :heavy_check_mark: | [WCA](./MPD-Page-%23-WCA) | :heavy_check_mark: | :heavy_check_mark:
+| [WPN](./MPD-Page-%23-WPN) | :heavy_check_mark: | :x: | [TSD](./MPD-Page-%23-ENG) | :x: | :heavy_check_mark: |
 | FUEL | :heavy_check_mark: | :x: | FCR |  :x: | :heavy_check_mark: |
-| FLT | :heavy_check_mark: | :x: | [ENG](./MPD-Page:-ENG) |  :x: | :heavy_check_mark: |
+| FLT | :heavy_check_mark: | :x: | [ENG](./MPD-Page-%23-ENG) |  :x: | :heavy_check_mark: |
 
 <sup>1</sup> Not all of these navigations are currently implemented. We are currently working on it.
