@@ -7,25 +7,15 @@ List of changes from the steam version to the dev version
 ## Ongoing Changelog
  - CBA compat change has brought control options so you can bing keys to functions (Mattysmith22)
  - New AFM flight profile (BradMick)
- - missile tracking lag reduction on servers
  - Sound rework with the MPD Buttons and engine panel
  - Engine panel Rework to be more realistic (Mattysmith22)
  - Longbow radar script Rewrite (scripted radar now turns on with the vanilla radar controls "LCTRL + R")
- - Cscope Screen zone has been expanded so it's no longer restricted to the bottom-right section of the screen
- - Cscope range has been increased so stored data can be seen past 8KM On TADS
  - Vanilla Arma 3 missile flight trajectories 
  - ECM script rework// now only one Warning per missile & jamming Values // IR 60%, RF 70%, UNK 70%
- - Cscope marker for Known anti-air units
- - Removal of auto hover cyclic detection disabling system
- - PNVS monocle PIP has a slightly less transparent background
- - Alternate sensor display so pilot sees gunner camera direction & gunner sees pilot camera direction
  - Added proper 3D M130 flares dispenser on the tail
  - Fixed ACRE intercom preventing racks radio PTTs usage
  - Fixed AGM-144 max altitude launch
- - Fixed skin locality issue
- - Fixed 300 rounds magazine upon rearming
  - Added A3TI full compatibility
- - Reduced burst limit cooldown to 1 second instead of 3 seconds
  - Complete weapon sounds overhaul based on JSRS shaders
  - Fixed rotor blur shadow
  - Changed default loadout for the FCR variant
@@ -38,12 +28,13 @@ List of changes from the steam version to the dev version
  - improved FCR scripts
  - textures for the different Hellfire types now available
  - Target point tracking (LCTRL + T)
+ - Fixed Laser & Gun stability
 
 ## Stuff that has changed but might be mute after future updates
- - M230 & Laser are unstable & jittery (Known unintentional bug from CBA update)
+ - TBD
 
 ## Upcoming updates
  - TBD
 
 ## Currently broken items
- - Cscope still flickers when presented with more than 16 targets
+ - Cscope cant prioritise when there are more that 16 priorities available
