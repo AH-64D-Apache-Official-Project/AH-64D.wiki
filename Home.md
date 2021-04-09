@@ -4,8 +4,6 @@ This documentation is a work in progress, but contains a lot of the information 
 
 If would like to contribute some of your time to help us with this work then please contact mattysmith22 on our discord channel.
 
-# [![Discord icon ](images/discord-logo.png)Join our discord here!](https://discord.gg/rB6yDDy)
-
 ### Introduction
 
 * [Setting Up](Setting-Up)
