@@ -8,5 +8,8 @@ This is expected and normal behavior.
 
 On the topic of the engine page overhaul: All torques displayed are accurate as are fuel flows. The engine page also replicates the effects of ground effect and airspeed on torque. As the aircraft ascends out of ground effect, the required hover torque will increase up to an altitude of 50 feet. Gross weight is also dynamic with SFM+. The baseline configuration for the aircraft (8 hellfires, 38 rockets, 1200rds of 30mm and 2517lbs of fuel) requires an IGE hover torque of ~83% TQ and OGE ~103% TQ dual engine. You are limited to a maximum TQ dual engine of 100% continously and between 101 to 115% TQ for 6 seconds. Exceeding this time limit or 115% will cause damage to the aircraft. You will have to make a decision: Do you take fewer weapons or less fuel? As the aircraft burns fuel and you fire weapons, the aircraft weight will update dynamically thus reducing your current power requirements.
 
-
+The aircraft is trimmed via the stabilator for the following airspeeds: 
+70kts at ~43% to 48% TQ depending on gross weight
+90kts at ~52% to 58% TQ depending on gross weight
+120kts at ~65% to 100% TQ depending on gross weight
 
