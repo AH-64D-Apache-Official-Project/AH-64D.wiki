@@ -2,6 +2,10 @@ SFM+ is an experiment aimed at improving the stock ARMA Simple Flight Model (SFM
 
 Currently the only force generator in SFM+ is a fully dynamic stabilator. The function of the stabilator was developed using "First Article Preproduction Tests of the AH-64A Helicopter" (https://apps.dtic.mil/dtic/tr/fulltext/u2/a170594.pdf) and operators just as it does in the actual helicopter. The values are custom to the mod, but present accurate behaviors based on control input and airspeed. The chart below shows the stabilator schedule developed for the mod. Along the vertical axis is stabilator position, where a negative value means the stabilator is scheduled trailing edge down and positive value indicates the stabalator is scheduled trailing edge up. 
 
+|Stabilator Schedule|Collective Example|
+|:--:|:--:|
+|![Stabilator Schedule](images/sfmplus/stabilatorSchedule.PNG)|![Collective Example](images/sfmplus/throttleExample.PNG)
+
 There are 5 unique schedules based on collective input. 0% collective means the collective (or throttle) is fully down (or back). 100% collective means the collective (or throttle) is fully up (or forward). This is ONLY with regards to the physical position of your input device and has NOTHING to do with the TQ in the aircraft. The general logic is this: A reduction in collective implies a desire to decelerate this will cause the stabilator to schedule up and result in the nose pitching up, the pilot has to apply forward cyclic to manage this pitch rate. Conversely, an increase in collective implies a desire to accelerate, this will cause the stabilator to schedule down and result in the nose pitching down, the pilot has to apply aft cyclic to manage this pitch rate. 
 
 This is expected and normal behavior.
