@@ -17,3 +17,4 @@ The aircraft is trimmed via the stabilator for the following airspeeds:
 * 90kts at ~52% to 58% TQ depending on gross weight
 * 120kts at ~65% to 100% TQ depending on gross weight
 
+More additions will be made in the future, for now this is a limited feature test being used to lay the ground work for a replacement for the AFM.
