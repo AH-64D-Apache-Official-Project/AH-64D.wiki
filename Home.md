@@ -10,11 +10,11 @@ If would like to contribute some of your time to help us with this work then ple
 * [Keybinds](Keybinds)
 * [Glossary of terms](Glossary-of-terms)
 * [Startup procedure](Startup-Procedure)
-* [SFM+](sfmplus)
 
 ### Avionics
 * [MPDs](MPDs)
 * [Cockpit Controls](Cockpit-controls)
+* [SFM+](SFM-Plus)
 
 ### Weapons & Targeting
 * [Weapon Sighting](Weapon-Sighting)
