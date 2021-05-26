@@ -29,12 +29,16 @@ List of changes from the steam version to the dev version
  - textures for the different Hellfire types now available
  - Target point tracking (LCTRL + T)
  - Fixed Laser & Gun stability
-
-## Stuff that has changed but might be mute after future updates
- - TBD
+ - Added compatibility for LESH towing
+ - Addition of Early SFMPLUS (Including: dynamic fuel flow, Realistic Engine Values, Functional Stabilator)
+ - Cscope priority by range
+ - Fixed MP bug where gunner's seat would not always turn on MPDs on JIP
 
 ## Upcoming updates
- - TBD
+ - Fire Control Radar Update #66
 
 ## Currently broken items
- - Cscope cant prioritise when there are more that 16 priorities available
+ - The FCR never forgets targets once it acquires them
+ - Flood lighting & backlighting
+ - Rocket salvos
+ - Rocket accuracy
