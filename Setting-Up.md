@@ -20,15 +20,3 @@ To do this, complete the following steps:
 5. Press *OK* until you are back at the main menu
 
 ![](images/screenshots/controls-setup.png)
-
-## Flight model setup
-
-It is recommended to fly this aircraft in AFM (Advanced flight model) and as such you must set them. Go to "Options > Game" And set the following values:
-
-* Helicopter flight model: Advanced
-* Auto Trim: Enabled
-* Rough Landing: Enabled
-* Wind Effects: Disabled
-* Stress Damage: Disabled
-
-![](images/screenshots/fm-setup.png)
