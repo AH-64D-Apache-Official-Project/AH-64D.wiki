@@ -33,12 +33,13 @@ It can be in one of two modes, either ATK or NAV. In ATK, it is going to show yo
 7. Wind bearing and speed (in knots)
 8. The current Priority Fire Zone selected.
 9. The current mode the aircraft is in.
-10. The bearing from the nose of the aircraft to the currently selected target / waypoint.
+10. The bearing from the nose of the aircraft to the currently selected target
+11. Current distance to the selected target. In addition to this, when in transit, an ETA will appear below it.
 
 ### NAV mode (Figure 2)
-10. Current distance to the selected waypoint. In addition to this, when in transit, an ETA will appear below it.
-11. Home waypoint (`00`.) This is set by where the helicopter spawns in, and even clearing all waypoints will keep this one.
-12. The currently selected waypoint (`01`.) You can tell it is currently selected by the circle below the number being filled in, rather than hollow.
+11. Current distance to the selected waypoint. In addition to this, when in transit, an ETA will appear below it.
+12. Home waypoint (`00`.) This is set by where the helicopter spawns in, and even clearing all waypoints will keep this one.
+13. The currently selected waypoint (`01`.) You can tell it is currently selected by the circle below the number being filled in, rather than hollow.
 
 | Selected | Not selected |
 | :-: | :-: |

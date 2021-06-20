@@ -14,6 +14,7 @@ If would like to contribute some of your time to help us with this work then ple
 ### Avionics
 * [MPDs](MPDs)
 * [Cockpit Controls](Cockpit-controls)
+* [SFM+](SFM-Plus)
 
 ### Weapons & Targeting
 * [Weapon Sighting](Weapon-Sighting)
