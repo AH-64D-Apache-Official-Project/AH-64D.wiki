@@ -13,8 +13,9 @@ Since the Apache mod aims for realism in as many places as possible we use a lot
 | KU | Keyboard unit. The small keyboard on the left hand side of the cockpit. (:construction: not currently implemented) |
 | LRFD | Laser rangefinder / designator. Part of the TADS. |
 | MPD | Multi-purpose display. The two displays that are visible in both the PLT and CPG seat. These are the operator's primary method of accessing avionics and targeting information |
+| NTS | Next-to-shoot. The selected target on the FCR. It is the target that will be locked if an AGM-114L missile as launched. |
 | PFZ | Priority fire zone - a zone that can be designated on the TSD as an area of interest. It can be then used to filter the display by area, or you can transmit targets in the area to another Apache. |
-| PLT | Pilot. |
+| PLT | Pilot. Back-seater in the aircraft |
 | PNVS | Pilot Night Vision System - The small camera above the TADS that the pilot has control of. |
 | SAL | Semi active laser - type of laser guidance used by the majority of the AGM-114 hellfire missiles (other than the L model.) Comes in two variants (SAL-1 and SAL-2) depending on the generation of the guidance system |
 | TADS | Target Acquisition and Designation System - The large camera system on the nose of the aircraft. It provides the more advanced optics used by the CPG to find targets (like high magnification day TV and thermal optics.) It also contains the laser designation system. |

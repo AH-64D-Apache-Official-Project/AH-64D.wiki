@@ -10,7 +10,7 @@
 9. Power Levers Idle Mode
 10. Power Levers Fly Mode
 
-![](https://i.imgur.com/LRzAM2e.png)
+![Front panel image](/images/screenshots/leftConsole.png)
 
 
 ## Front Panel
@@ -22,9 +22,8 @@
 6. Compass
 7. Altitude Altimeter + Air Speed Altimeter
 
-![](https://i.imgur.com/pezrnf9.png)
+![Front panel image](/images/screenshots/frontPanel.png)
 
 ## Right Panel
 1. Click To Bring Up Monocle
-![](https://i.imgur.com/Qu8Yb5D.png)
-
+![Front panel image](/images/screenshots/rightConsole.png)

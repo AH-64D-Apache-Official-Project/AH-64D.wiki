@@ -12,18 +12,14 @@ Most information here is provided both visually and graphically, via the vertica
 
 ## Info
 
-> :helicopter: means that this information is taken from ARMA's Advanced Flight Model (AFM.)
-
-1. :helicopter: Engine torque levels, where 100% is the maximum normal value. You can exceed this value for small periods of time, but extended usage in this area is not recommended.
+1. Engine torque levels, where 100% is the maximum normal value. You can exceed this value for small periods of time, but extended usage in this area is not recommended.
 2. Turbine Gas Temperature. This is not simulated by the flight model, and as such is only important during startup
-3. :helicopter: Np is the turbine engine's RPM. It is given as a percentage of the normal value.
-4. See above.
+3. Np is the turbine engine's RPM. It is given as a percentage of the normal value.
+4. Numeric format of the engine's Np
 5. Ng is the generator turbine shaft's RPM, as a percentage of the normal value. This is only important during startup.
 6. The engine oil PSI. This is only important during startup.
 7. :construction: This is the pressure indicators for all 4 of the hydraulics systems. This is static, and not currently implemented.
-8. :helicopter: Nr is the main rotor rpm.
-
-> :heavy_exclamation_mark: During startup all of the information displayed may not accurately represent what is going on in the helicopter simulation, because of [reasons](Developer-Notes:-Engine-Control.md). However, once both power levers have been advanced to fly the helicopter's simulation is shown completely accurately.
+8. Nr is the main rotor rpm.
 
 ## Operations
 

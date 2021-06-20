@@ -17,8 +17,10 @@ If would like to contribute some of your time to help us with this work then ple
 
 ### Weapons & Targeting
 * [Weapon Sighting](Weapon-Sighting)
-* [Hellfire Missile Operation](Hellfire-Missile-Operation)
 * [Fire Control Radar](Fire-Control-Radar)
+
+* [M230 Operation](M230-Operation)
+* [Hellfire Missile Operation](Hellfire-Missile-Operation)
 
 ### User interface
 * [Head tracking mode](Head-Tracking)

@@ -121,4 +121,4 @@ The following options are available for filtering targets:
 
 This is an advanced topic, and really needs its own wiki page explaining what they are and how to use them.
 
-This feature is only really useful when you are working with multiple apaches and the other apache's don't have radar.
+This feature is only really useful when you are working with multiple apaches and the other apaches don't have radar.
