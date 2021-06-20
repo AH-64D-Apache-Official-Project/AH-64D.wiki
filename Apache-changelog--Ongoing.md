@@ -6,7 +6,7 @@ List of changes from the steam version to the dev version
 
 ## Ongoing Changelog
  - CBA compat change has brought control options so you can bing keys to functions (Mattysmith22)
- - New AFM flight profile (BradMick)
+ - New SFM+ flight profile (BradMick)
  - Sound rework with the MPD Buttons and engine panel
  - Engine panel Rework to be more realistic (Mattysmith22)
  - Longbow radar script Rewrite (scripted radar now turns on with the vanilla radar controls "LCTRL + R")
