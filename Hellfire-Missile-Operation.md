@@ -39,7 +39,7 @@ If you haven't selected the right laser, repeat step 3 until the correct lase is
 There are two modes of the missile that should be considered before firing : LOBL/LOAL and whether it is in constraints or not. This state of the missile is shown in the IHADSS by a box. The box is big when it is LOBL, small for LOAL, and the box becomes dashed when it is out of constraints. You should make sure the missile is in constraints before firing.
 
 | | LOBL | LOAL |
-| :-- | :-- | :-- |
+| :-- | :-: | :-: |
 | In constraints | ![LOBL in bounds](images/tex/hdu/ah64_lobl.png) | ![LOAL out of bounds](images/tex/hdu/f16_rsc_jhmcs_targ.png)
 | Out of constraints | ![LOBL out of bounds](images/tex/hdu/ah64_lobl_nolos.png) | ![LOAL in bounds](images/tex/hdu/f16_rsc_jhmcs_targ_nolos.png)
 

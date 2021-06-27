@@ -16,8 +16,8 @@ As an example, the PLT has HMD as their currently selected sight, and they have 
 |     |     |
 | :-: | :-- |
 | Step 1 | ![1](images/weapons/rktEngage_01.png) |
-| Step 3 | ![2](images/weapons/rktEngage_02.png) |
-| Step 2 | ![3](images/weapons/rktEngage_03.png) |
+| Step 2 | ![2](images/weapons/rktEngage_02.png) |
+| Step 3 | ![3](images/weapons/rktEngage_03.png) |
 | Step 4 | ![4](images/weapons/rktEngage_04.png) |
 
 
