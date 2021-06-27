@@ -8,7 +8,7 @@ There are two modes available to the crew when employing rockets: NORM (a.k.a. a
 
 | NORM | FXD |
 | :-: | :-: |
-| ![NORM](images/weapons/rktCursor-NORM.png) | ![FXD](images/weapons/rktCursor-FXD.png)
+| ![NORM](images/weapons/rktCursor-NORM.PNG) | ![FXD](images/weapons/rktCursor-FXD.png)
 
 ![State machine](images/dev/engineStateMachine.png)
 
