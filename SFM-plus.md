@@ -20,3 +20,46 @@ The aircraft is trimmed via the stabilator for the following airspeeds:
 Without the stabilator, the aircraft will maintian straight and level flight at 55kts with 56% TQ applied.
 
 More additions will be made in the future, for now this is a limited feature test being used to lay the ground work for a replacement for the AFM.
+
+# SFM+ 2.0 (Upcoming features, not yet implemented)
+
+## Damage Modeling
+SFM+ 2.0 now features damage modeling. This is a means of enforcing proper startup procedures and enhance realism. No long will you be able to start a single engine and leave it at idle and take off. Within 30 seconds of exceeding the limits outlined below the transmission will fail and the aircraft fall out of the sky.
+
+**During Start**
+
+|Tq | Nr|
+|:---|:---|
+| <= 30% | <= 50% |
+| <= 70% | <= 90% |
+
+**Single Engine Torque**
+|Tq | Time |
+|:---|:---|
+| 0 to 110% | Normal Operation|
+| 110% | Continuous |
+| 111 to 122% | 2.5 Minutes |
+| 123 to 125% | 6 Seconds |
+
+**Dual Engine Torque**
+|Tq | Time |
+|:---|:---|
+| 0 to 100% | Normal Operation|
+| 100% | Continuous |
+| 101 to 115% | 6 Seconds |
+
+
+## Engine Start Differences
+SFM+ 2.0 no longer requires you to wait for the Ng to peak at 23% before bringing a power lever to idle. In addition to this, power levers may be manipulated indpendently again AFTER the power levers have been advanced to fly. The revised start up procedure is as follows:
+
+1. Start switch to Start
+2. At the first sign of Ng, Power Lever - IDLE
+3. Monitor for a rise in TGT, Engine Oil and Np within 45 seconds of bringing ther power lever to IDLE.
+4. Check the start box does not go out prior to 52% Ng (not yet implemented)
+5. Second engine start after attaining Ng IDLE speed of 67.9%.
+
+After the second engine has been started and stabilized at IDLE, advance simultaneously advanced both power levers to fly (default action). 
+
+## Single Engine Sim
+
+Once the power levers are at fly, each power lever can be manipulated indpendently. Beware of your current Tq, as it WILL double, potentially exceeding the Tq limits outlined above.
