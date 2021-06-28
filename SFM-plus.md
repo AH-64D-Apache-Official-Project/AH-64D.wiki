@@ -58,7 +58,7 @@ SFM+ 2.0 no longer requires you to wait for the Ng to peak at 23% before bringin
 4. Check the start box does not go out prior to 52% Ng (not yet implemented)
 5. Second engine start after attaining Ng IDLE speed of 67.9%.
 
-After the second engine has been started and stabilized at IDLE, advance simultaneously advanced both power levers to fly (default action). 
+After the second engine has been started and stabilized at IDLE, simultaneously advance both power levers to fly (default action). 
 
 ## Single Engine Sim
 
