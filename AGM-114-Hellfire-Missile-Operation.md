@@ -1,4 +1,4 @@
-# Hellfire Missile Operation
+# AGM-114 Hellfire Missile Operation
 
 The flight profile system for the AGM-114 hellfires (SAL and RF) has been re-done with the CBA compat. Both the way you operate laser-guided hellfires and the way the IHADSS displays the missile symbology has changed significantly
 
