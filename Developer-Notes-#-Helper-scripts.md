@@ -79,7 +79,15 @@ Turn on your battery, your APU then run this script.
 This is really not recommended, it jumps between engine states in a not supported way. Could theoretically to your apache literally blowing up on occasion.
 
 ```sqf
-vehicle player setVariable ["fza_ah64_enginestates", [["FLY", time], ["FLY", time]]];
+vehicle player animateSource ["plt_rtrbrake", 0];
+vehicle player animate["plt_batt", 1];
+vehicle player animate["plt_apu", 1];
+vehicle player setVariable ["fza_sfmplus_engStartSwitchState",["OFF", "OFF"]];
+vehicle player setVariable ["fza_sfmplus_engPowerLeverState",["FLY", "FLY"]];
+vehicle player setVariable ["fza_sfmplus_engState",["ON", "ON"]];
+vehicle player setVariable ["fza_ah64_estarted", true, true];
 vehicle player animate["plt_eng1_throttle", 1];
 vehicle player animate["plt_eng2_throttle", 1];
+vehicle player engineon true;
+vehicle player animate["plt_apu", 0];
 ```
