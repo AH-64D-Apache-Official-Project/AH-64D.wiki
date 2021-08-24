@@ -74,8 +74,6 @@ copyToClipboard (_arr joinString toString [13, 10])
 
 # Auto engine startup
 
-Turn on your battery, your APU then run this script.
-
 This is really not recommended, it jumps between engine states in a not supported way. Could theoretically to your apache literally blowing up on occasion.
 
 ```sqf
