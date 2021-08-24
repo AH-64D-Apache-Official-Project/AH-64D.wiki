@@ -80,7 +80,6 @@ This is really not recommended, it jumps between engine states in a not supporte
 vehicle player animateSource ["plt_rtrbrake", 0];
 vehicle player animate["plt_batt", 1];
 vehicle player animate["plt_apu", 1];
-vehicle player setVariable ["fza_sfmplus_engStartSwitchState",["OFF", "OFF"]];
 vehicle player setVariable ["fza_sfmplus_engPowerLeverState",["FLY", "FLY"]];
 vehicle player setVariable ["fza_sfmplus_engState",["ON", "ON"]];
 vehicle player setVariable ["fza_ah64_estarted", true, true];
