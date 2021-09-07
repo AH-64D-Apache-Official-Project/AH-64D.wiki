@@ -1,21 +1,37 @@
-**1. How do I click on the cockpit.**
-- You click by binding user action 20.
+**1. How do I interact with cockpit switches?**
+- You need to bind "Crosshair Action" by going to Options > Controls > Configure Addons and bind Crosshair Action to the desired keyboard input.
 
-**2. How do I turn on the engines.**
-- Rotor brake off, battery on, APU on, eng 1 start switch, eng 1 power level idle, eng 2 start switch, eng 2 power level idle, wait 1 minute, power levels fly.
-- Not all these steps are instant. The real helicopter takes like 7 min if you're fast. Wait ... if the next step isn't working... wait.
+**2. How do I map inputs to my HOTAS?**
+- Go to Options > Controls > Custom controls and bind your desired HOTAS input to a custom input, then assign this custom input to "Crosshair Action" as discussed previously.
 
-**3. How do I rearm, there's no arming menu?**
-- The arming menu was removed in place of the Arma 3 pylon system.
-- You can rearm the same way as any other helicopter, ammo truck, Zeus, ace pylon system, attributes in Eden editor.
+**3. How do I start the aircraft?**
+1. Rotor Brake Switch - OFF
+2. Battery Switch - ON
+3. Eng 1 Start Switch - Start
+4. Ng - Check 23%
+5. Power Lever - Idle
+When Ng stabilized at idle (~67.9%), repeat steps 3 through 5
+6. Power Levers - Advance to fly when ENG OIL PSI 70 (~1 minute after second reaches idle)
 
-**4. How do I turn on the radar, the old key isn't turning it on anymore.**
-- The radar now uses the Arma 3 radar key, Default is Lctrl + R.
+**4. How do I change the aircraft loadout/re-arm?**
+- The legacy re-arming menu was removed and replaced with the ARMA 3 pylon system.  
+- ED3N: Right click on the helicopter and select attributes and locate Pylon Settings.
+- In Game: Ammo truck, Zeus, or ACE, same as any other helicopter in the game.
 
-**5. Is the ATAS/Aim-92 stinger getting added back.**
-- No as there is no officially released documentation of its implementation for our block of the apache.
-- If you want it added go find documentation of its implementation.
+**5. How do I turn on the radar, the "salute" key doesn't work.**
+- The radar now uses the ARMA 3 radar key, Default is Lctrl + R.
 
-**6. How do i get the IHADSS (flight symbols in the eyepiece) up.**
-- On your right hip there is a container that when clicked will give you the monocle.
-- Once the apache apu is on, you can turn the IHADSS on by clicking the top right knob on the video panel (says IHADSS BRIGHNESS), located to the left of the left MPD.
+**6. What happened to the ATAS-92 Stinger?**
+- The ATAS was removed since there is no open source information on it's implementation in the aircraft and conflicts with the projects current direction. It will not be re-added.
+
+**7. How do I "attach" (turn on) the Helmet Display Unit (HDU)?**
+- Right panel below the cockpit door handle and directly behind the COM panel is the storage container for the HDU. Click on the container to "attach" (turn on) the HDU.
+
+**8. My HDU is "attached" but there's no symbology being displayed.**
+- On the left side of the instrument panel, below the ARMAMENT panel is the pilot VIDEO panel. Locate and click on the IHADSS BRT CONT to display HDU symbology. NOTE: The HDU symbology will only display when the APU is ON.
+
+**9. How do I prevent the cursor (green x) from moving while using TrackIR or other head tracking software?**
+- To prevent the cursor from moving go to Options > Addon Options and de-select: Allow cursor movement while in headtracking mode. Conversely if you want it to move, select this option. The cursor can be centered by pressing numpad 5.
+
+**10. I can't start the aircraft and the engine page is displaying values.**
+- You need to ensure only ONE axis is mapped to Collective Raise (Analog) and Collective Lower (Analog). Due to the nature of how ARMA handles throttle input (and with the mods Simple Flight Model (SFM) enhancements), this is required for it to function correctly.
