@@ -3,7 +3,7 @@
 
 **2. How do I turn on the engines.**
 - Rotor brake off, battery on, APU on, eng 1 start switch, eng 1 power level idle, eng 2 start switch, eng 2 power level idle, wait 1 minute, power levels fly.
--Not all these steps are instant. The real helicopter takes like 7 min if you're fast. Wait ... if the next step isn't working... wait.
+- Not all these steps are instant. The real helicopter takes like 7 min if you're fast. Wait ... if the next step isn't working... wait.
 
 **3. How do I rearm, there's no arming menu?**
 - The arming menu was removed in place of the Arma 3 pylon system.
