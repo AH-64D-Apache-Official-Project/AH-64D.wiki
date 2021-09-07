@@ -35,3 +35,11 @@ When Ng stabilized at idle (~67.9%), repeat steps 3 through 5
 
 **10. I can't start the aircraft and the engine page is displaying values.**
 - You need to ensure only ONE axis is mapped to Collective Raise (Analog) and Collective Lower (Analog). Due to the nature of how ARMA handles throttle input (and with the mods Simple Flight Model (SFM) enhancements), this is required for it to function correctly.
+
+**11. How do I add waypoints to the TSD?**
+1. TSD button - Select
+2. NAV Phase (B2) - Verify
+3. Add (R1) - Select
+4. Go to the ARMA map screen and left click on the map, then exit ARMA map screen.
+5. XMIT (R3) - Select to save waypoints
+6. ZOOM (L1) - Select appropriate scale to verify WPs saved successfully.
