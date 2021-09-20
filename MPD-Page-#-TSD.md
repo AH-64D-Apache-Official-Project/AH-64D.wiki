@@ -47,7 +47,7 @@ It can be in one of two modes, either ATK or NAV. In ATK, it is going to show yo
 
 ### Target types
 
-Here is a table of all types of tables, how they will look in different situations and their name as a type.
+Here is a table of all types of targets, how they will look in different situations and their name as a type.
 
 | Type | Icon | Icon (selected) |
 | :-- |  :-: | :-: |
