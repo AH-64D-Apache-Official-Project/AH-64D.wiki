@@ -30,7 +30,15 @@ Air radar scans 360 degrees while Ground radar scans less the 180 degrees (class
 
 ## Target Types
 
-![](https://i.imgur.com/UGsi2At.png)
+Here is a table of all types of targets, how they will look in different situations and their name as a type.
+
+| Type | Icon | Icon (selected) |
+| :-- |  :-: | :-: |
+| Aircraft | ![](images/tex/icons/ah64_ac.png) | ![](images/tex/icons/ah64_ac_trk.png)
+| Air Defence Artillery (AA) | ![](images/tex/icons/ah64_ada.png) | ![](images/tex/icons/ah64_ada_trk.png)
+| Generic (Unknown type) | ![](images/tex/icons/ah64_gen.png) | ![](images/tex/icons/ah64_gen_trk.png)
+| Tracked | ![](images/tex/icons/ah64_tnk.png) | ![](images/tex/icons/ah64_tnk_trk.png)
+| Wheeled | ![](images/tex/icons/ah64_whl.png) | ![](images/tex/icons/ah64_whl_trk.png)
 
 ## How to cycle between targets?
 
