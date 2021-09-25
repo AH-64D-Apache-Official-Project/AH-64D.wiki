@@ -43,3 +43,6 @@ When Ng stabilized at idle (~67.9%), repeat steps 3 through 5
 4. Go to the ARMA map screen and left click on the map, then exit ARMA map screen.
 5. XMIT (R3) - Select to save waypoints
 6. ZOOM (L1) - Select appropriate scale to verify WPs saved successfully.
+
+**12. How do I zoom when using the Pilot Night Vision System (PNVS) camera?**
+- Since this isn't a feature of the actual aircraft, it is not a feature in the mod. Short answer is: You don't.
