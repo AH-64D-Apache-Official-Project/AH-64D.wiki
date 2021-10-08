@@ -10,10 +10,6 @@ The laser can be turned on in the following methods:
 * WPN page (on the right hand side of the MFD)
 * Switching the LRFD using the `F` key and then turning it on the normal way
 
-> :information_source: When you turn on the LRFD, the laser designator won't be seen as "on" until you point it at an object. That is just because the `LaserTarget` object hasn't been instanciated
-
-> :construction: The laser may be slightly off from when you are pointing, that is because currently the laser is fired from the M230. It needs to be worked on.
-
 ## Missile operation
 
 Missle trajectories can be changed either using the TRAJ button on the right hand side of the MPD whe, or by cycling using the `F` key. The 3 available trajectories are `LO`, `HI` and `DIR`. The same modes are available for both missile types.
