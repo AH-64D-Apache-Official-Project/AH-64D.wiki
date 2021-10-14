@@ -17,7 +17,7 @@
 
 # Upcoming PR 
  - Rename of hit point for Easier zues damage 
- - coming with the Arma 2.06 update is a FCR/ASE Redo & Modded keybind
+ - coming with the Arma 2.06 update is a FCR/ASE Redo
  - coming with the Arma 2.06 update is Modded keybind
  - AI CREW Functionality, Default gear, Armor boost
  - SFM plus update
