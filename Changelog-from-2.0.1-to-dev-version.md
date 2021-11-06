@@ -29,7 +29,7 @@
  - Standby jammers will automatically turn on Operational Jammers 1.5 seconds after an incoming missile warning and will leave it on
  - Operational Jammers will Proactively jam for 120 seconds before overheating
 
-# Default Crew
+# Default Crew Kit
  - A Default Crew kit had been made for the Apache using the available vanilla kit, The kit Consists of the following items.
  - Weapons: Spar-16 Equipped with an MRCO & Flashlight, P07 sidearm.
  - Clothes: Combat Fatigues (MTP), Carrier Lite (Green), Heli Pilot Helmet (CSAT). 
