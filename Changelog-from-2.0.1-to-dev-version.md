@@ -1,11 +1,3 @@
- - Fixed 30mm ace rearm 
- - Fixed rocket salvo
- - Fixed Hellfire stability
- - Fixed TADS shake Bug
- - Fixed Floodlighting, No longer jumps around, either Seat can now activate it in multiplayer
- - Updated Flare visuals (Flares sourced from USAF AC-130 BETA, Credit to Pingopete)
- - Fixed PNVS jitteriness with head tracking
-
 # sfm plus Changelog
  - Added damage when aircraft torque limits are exceeded
  - Rewrote how torque is handled to make it more stable and 'true to life'
@@ -30,13 +22,25 @@
  - Operational Jammers will Proactively jam for 120 seconds before overheating
 
 # Default Crew Kit
- - A Default Crew kit had been made for the Apache using the available vanilla kit, The kit Consists of the following items.
+ - A Default Crew kit had been made for the Apache using the available vanilla kit, The kit consists of the following items.
  - Weapons: Spar-16 Equipped with an MRCO & Flashlight, P07 sidearm.
- - Clothes: Combat Fatigues (MTP), Carrier Lite (Green), Heli Pilot Helmet (CSAT). 
+ - Clothes: Combat Fatigues (MTP), Carrier Lite (Green), Heli Pilot Helmet (CSAT)
  - Equipment: Black NVG, Binoculars, Map, GPS, Radio, Compass & watch
  - Ammo: 6x 5.56mm 30RND Yellow Tracer Mag, 2x 9mm 16Rnd Mag, 6x Smoke Grenades (White, Blue & Purple) & 2x IR Grenade
+
+# Changes
+ - Apache Armor Has been boosted 20%
+ - Rocket salvo fire rates have been increased
+ - Updated Flare visuals (Flares sourced from USAF AC-130 BETA, Credit to Pingopete)
+
+# Miscellaneous Fixes 
+ - 30mm ace rearm Bug When not Rearming the entire magazine
+ - rocket salvo Has been reactivated
+ - Hellfire stability Has been improved and is now smooth
+ - The TADS shaking when the heli was damaged
+ - Floodlighting, No longer jumps around, either Seat can now activate it in multiplayer
+ - PNVS jitteriness with head tracking
 
 # Upcoming PR 
  - Rename of hit point for Easier zues damage 
  - coming with the Arma 2.06 update is Modded keybinding
- - AI CREW Functionality, Default gear, Armor boost, fire extinguisher system
