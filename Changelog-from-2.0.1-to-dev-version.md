@@ -31,10 +31,10 @@
 
 # Default Crew
  - A Default Crew kit had been made for the Apache using the available vanilla kit, The kit Consists of the following items.
- Weapons: Spar-16 Equipped with an MRCO & Flashlight, P07 sidearm.
- Clothes: Combat Fatigues (MTP), Carrier Lite (Green), Heli Pilot Helmet (CSAT). 
- Equipment: Black NVG, Binoculars, Map, GPS, Radio, Compass & watch
- Ammo: 6x 5.56mm 30RND Yellow Tracer Mag, 2x 9mm 16Rnd Mag, 6x Smoke Grenades (White, Blue & Purple) & 2x IR Grenade
+ - Weapons: Spar-16 Equipped with an MRCO & Flashlight, P07 sidearm.
+ - Clothes: Combat Fatigues (MTP), Carrier Lite (Green), Heli Pilot Helmet (CSAT). 
+ - Equipment: Black NVG, Binoculars, Map, GPS, Radio, Compass & watch
+ - Ammo: 6x 5.56mm 30RND Yellow Tracer Mag, 2x 9mm 16Rnd Mag, 6x Smoke Grenades (White, Blue & Purple) & 2x IR Grenade
 
 # Upcoming PR 
  - Rename of hit point for Easier zues damage 
