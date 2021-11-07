@@ -46,3 +46,6 @@ When Ng stabilized at idle (~67.9%), repeat steps 3 through 5
 
 **12. How do I zoom when using the Pilot Night Vision System (PNVS) camera?**
 - Since this isn't a feature of the actual aircraft, it is not a feature in the mod. Short answer is: You don't.
+
+**13. Why can't I assign weapons to the pilot?**
+- Currently the mod assumes all weapons are handled by the CPG. As a result if you place weapons on the PLT in the Editor, certain key functions, such as the symbology required for aiming will not be present.
