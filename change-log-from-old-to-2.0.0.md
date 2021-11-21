@@ -34,10 +34,7 @@ List of changes from the steam version to the dev version
  - Cscope priority by range
  - Fixed MP bug where gunner's seat would not always turn on MPDs on JIP
 
-## Upcoming updates
- - Fire Control Radar Update #66
-
-## Currently broken items
+## broken items in this version
  - The FCR never forgets targets once it acquires them
  - Flood lighting & backlighting
  - Rocket salvos
