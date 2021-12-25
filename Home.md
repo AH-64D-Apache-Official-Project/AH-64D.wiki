@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io)
+
 # Welcome to the AH-64D Official Project Wiki!
 
 This documentation is a work in progress, but contains a lot of the information that you need to know for this mod.

@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io)
+
 During the CBA compat, I have rewritten how MPDs are run in this aircraft for improvements in performance, reliability, structure and reusability. Before we can have a discussion on what this system does right, we must first discuss the old system and its pitfalls.
 
 # Old MPD system.

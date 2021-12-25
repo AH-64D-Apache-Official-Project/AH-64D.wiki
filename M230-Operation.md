@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/weapons-m230.html)
+
 # M230 Operation
 
 ![Image of the M230 Chaingun](images/weapons/m230.jpg)

@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/glossary.html)
+
 Since the Apache mod aims for realism in as many places as possible we use a lot of terms and acronyms for their specificity and shortness. Unfortunately, some of these can seem obscure without knowing what they mean. Here is a list of such terms and their definitions in this context:
 
 | Term | Definition |

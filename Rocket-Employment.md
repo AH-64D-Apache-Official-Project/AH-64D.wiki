@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/weapons-rockets.html)
+
 # Rocket Employment
 
 Version 2.0 introduced a more accurate rocket steering cursor which uses the currently selected sight to provide maneuver cues to the crew in order to align the aircraft with the target. The following procedures outline how to engage a target cooperatively from a hover, but apply during running fire or diving fire engagements as well. For indepdendent rocket engagements, it is recommended that the FXD mode is employed.

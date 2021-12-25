@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/changelogs-dev)
+
 # sfm plus Changelog
  - Added damage when aircraft torque limits are exceeded
  - Rewrote how torque is handled to make it more stable and 'true to life'

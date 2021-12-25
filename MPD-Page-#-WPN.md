@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/mpd-wpn.html)
+
 # Introduction
 
 The WPN or Weapon page is one of the most important pages for the Co-Pilot Gunner (CPG). It is used to interact with the weapons and sensors present on the Apache.

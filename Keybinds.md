@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/keybinds.html)
+
 # Key bindings
 
 This mod adds a lot of custom controls that you can bind. What you may find though, is that not all of them are essential. Many of them are useful only to give you fast access to the control if you need it.

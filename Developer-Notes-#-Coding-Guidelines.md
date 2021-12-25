@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io)
+
 These are general coding guidelines for writing code in the apache mod. These are guidelines - not rules - and as such there may be circumstances where you should not follow them to make the code better. Just generally, if you follow these rules you cannot go far wrong.
 
 This document is based roughly on the [ACE3 coding guidelines](https://ace3mod.com/wiki/development/coding-guidelines.html#64-return-values), though with some differentiation as we follow a different project structure to them. Primarily, we don't use macros as regularly as they do.

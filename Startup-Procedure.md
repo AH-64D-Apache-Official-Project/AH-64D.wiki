@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/flight-model-startup.html)
+
 ## Medias
 
 Official Startup Video - [click here](https://www.youtube.com/embed/YlwNvxzRJCg)<br>

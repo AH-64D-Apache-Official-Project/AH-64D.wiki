@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/mpd-wca.html)
+
 # Warnings, Cautions, Advisories Page
 
 ![Image of WCA MPD page](images/mpd/mpd_wca.jpg)

@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io)
+
 # Engine control system
 
 This an explanation of how the engine control system works, how to extend it in the future and common pitfalls you may hit when dealing with rotorlib.

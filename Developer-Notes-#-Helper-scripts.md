@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io)
+
 > :heavy_exclamation_mark: These are scripts that are meant for developers and testers to use to debug this mod. These are **NOT** supported for general use and are only for debugging use. It could even crash your game! 
 
 # Engine datalogger

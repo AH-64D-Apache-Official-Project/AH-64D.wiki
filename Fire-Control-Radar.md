@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/targeting-fcr.html)
+
 **The Longbow FCR version enables automatic Target detection, Location, Classification and Prioritization.**
 FCR scans up to 8km.
 

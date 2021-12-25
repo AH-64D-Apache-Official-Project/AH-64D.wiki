@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/faq.html)
+
 **1. How do I interact with cockpit switches?**
 - You need to bind "Crosshair Action" by going to Options > Controls > Configure Addons and bind Crosshair Action to the desired keyboard input.
 

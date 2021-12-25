@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/ui-headtracking.html)
+
 # Head tracking mode
 
 As we know many of our users use tools like [TrackIR](https://www.naturalpoint.com/trackir/) to allow for in-game head movement, we have tried to add features that allow for improvements to their experience. That is why you will see an option called `Toggle Head Tracking On` in your action menu when in the helicopter. When selected, it adds a few small quality of life improvements:

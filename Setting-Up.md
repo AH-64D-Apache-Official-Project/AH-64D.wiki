@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/setup.html)
+
 # Mod Setup
 
 This is a tutorial on how to set up the AH-64D Apache Project mod for ArmA 3. This is short, but essential to do if you want to fly this aircraft!

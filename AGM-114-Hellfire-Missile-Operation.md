@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/weapons-hellfire.html)
+
 # AGM-114 Hellfire Missile Operation
 
 The flight profile system for the AGM-114 hellfires (SAL and RF) has been re-done with the CBA compat. Both the way you operate laser-guided hellfires and the way the IHADSS displays the missile symbology has changed significantly

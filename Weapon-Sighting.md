@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/weapons-sights.html)
+
 # Weapon Sighting
 
 The new release has an entire rework of how the weapons sighting system operates, in order to clean up code and bring it closer to the real aircraft. However, this means we have deviated significantly from how the previous version of the mod works, so it is good to re-acquaint yourself with the new definition.

@@ -1,3 +1,5 @@
+> # :heavy_exclamation_mark: This content is outdated, please see [here](https://ah-64d-apache-official-project.github.io/changelogs-v2-0-0)
+
  - Custom mod system Official apache changelog For Post CBA Compat - Rosd6(ollieollieolllie)
 List of changes from the steam version to the dev version
 
